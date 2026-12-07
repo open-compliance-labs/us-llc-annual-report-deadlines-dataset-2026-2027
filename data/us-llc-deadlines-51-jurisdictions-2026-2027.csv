@@ -1,0 +1,52 @@
+state_code,state_name,cadence,domestic_fee_usd,foreign_fee_usd,separate_mandatory_tax_usd,late_fee_usd,reinstatement_fee_usd,due_date_rule,dissolution_risk
+FL,Florida,annual,138.75,138.75,0,400,100,Jan 1 to May 1 on Sunbiz,Administrative dissolution in late September if unfiled after May 1 ($400 mandatory late fee applies immediately May 2).
+DE,Delaware,annual,400,400,0,200,200,June 1 flat LLC annual tax (no report),"Immediate $200 penalty after June 1 plus 1.5% monthly interest; good standing blocked until full tax, penalty, and interest clear."
+CA,California,biennial,20,20,800,250,20,Every 2 years in registration month (Form LLC-12),$250 delinquency penalty certified to the Franchise Tax Board; SOS suspension blocks legal standing after 60-day notice.
+TX,Texas,annual,0,0,0,50,0,May 15 Public Information / Franchise report,$50 Comptroller late report assessment; forfeiture of right to transact business in Texas follows prolonged non-filing.
+MA,Massachusetts,annual,500,500,0,0,100,On or before formation/registration anniversary,Administrative dissolution after two consecutive unfiled annual reports ($100 reinstatement plus $500 per missed year).
+WY,Wyoming,annual,60,60,0,0,100,First day of anniversary month ($60 min tax),Subject to administrative dissolution 60 days past the due date if license tax remains unpaid.
+NV,Nevada,annual,350,350,0,175,300,Last day of anniversary month on SilverFlume,$175 combined late fee ($75 list + $100 license) immediately past due; charter revocation after one year.
+NY,New York,biennial,9,9,0,0,0,Every 2 years during formation calendar month,"Marked Past Due on NY Department of State records, blocking Certificates of Status for lenders or foreign registrations."
+IL,Illinois,annual,75,75,0,100,200,Prior to 1st day of anniversary month (LLC-50.1),$100 late penalty on or after the 1st of the anniversary month; administrative dissolution 180 days past due.
+GA,Georgia,annual,60,60,0,25,250,Jan 1 to April 1 on Georgia eCorp ($60 online),$25 late penalty after April 1; administrative dissolution after 60-day delinquency notice ($250 reinstatement).
+NJ,New Jersey,annual,75,75,0,0,75,Last day of anniversary month on NJ DOR,Charter revocation after two consecutive missed annual reports ($75 reinstatement fee plus all back $75 reports).
+VA,Virginia,annual,50,50,0,25,100,Last day of anniversary month on SCC CIS,$25 late penalty immediately; automatic registration cancellation on the last day of the third month past due.
+WA,Washington,annual,70,70,0,25,140,Last day of anniversary month on CCFS,$25 delinquency fee ($95 total) after expiration; administrative dissolution roughly 120 days past due.
+CO,Colorado,annual,25,25,0,50,100,3-month window starting anniversary month,Marked Noncompliant (+$50 late fee) after 3-month window; Delinquent status follows 2 months later.
+MI,Michigan,annual,25,25,0,0,50,February 15 annually with Michigan LARA,Loses good standing after two consecutive missed years ($50 Certificate of Restoration plus $25 per missed statement).
+NC,North Carolina,annual,202,202,0,0,100,April 15 annually ($200 statutory / $202 online),Administrative dissolution 60 days after Secretary of State delinquency notice.
+MD,Maryland,annual,300,300,0,0,100,April 15 Form 1 on Maryland Business Express,Unfiled LLCs forfeit their right to do business and lose good standing in late fall.
+CT,Connecticut,annual,80,80,0,0,120,Jan 1 to March 31 at business.ct.gov,Overdue status blocks Certificates of Legal Existence; administrative dissolution follows 1 year after default.
+KY,Kentucky,annual,15,15,0,0,100,Jan 1 to June 30 on Kentucky FastTrack,60-day delinquency notice precedes administrative dissolution ($100 reinstatement fee).
+PA,Pennsylvania,annual,7,7,0,0,35,Jan 1 to September 30 under Act 122,Administrative dissolution/cancellation enforcement after statutory transition grace period (6 months post-due).
+MN,Minnesota,annual,0,0,0,0,25,December 31 annual renewal ($0 active),Immediate administrative termination after December 31 ($25 retroactive reinstatement fee).
+OR,Oregon,annual,100,275,0,0,100,Exact formation anniversary ($100 dom / $275 for),Administrative dissolution 45 days after delinquency notice ($100 reinstatement plus unpaid annual fees).
+WI,Wisconsin,annual,25,65,0,0,100,End of anniversary quarter ($25 dom / $65 for),Delinquent after one year unfiled; administrative dissolution follows subsequent notice.
+IN,Indiana,biennial,32,32,0,0,30,Every 2 years by end of anniversary month on INBiz,Administrative dissolution follows 60-day notice after prolonged delinquency.
+UT,Utah,annual,18,18,0,10,42,Last day of anniversary month,$10 late penalty immediately past expiration; expired/dissolved after 60 days.
+AR,Arkansas,annual,150,150,0,25,0,May 1 flat $150 LLC Franchise Tax,$25 late penalty plus 10% annual statutory interest; charter marked Not Current.
+ME,Maine,annual,85,150,0,50,150,June 1 on Maine ICRS ($85 dom / $150 for),$50 late filing penalty after June 1; administrative dissolution in autumn if unfiled.
+NH,New Hampshire,annual,102,102,0,50,135,Jan 1 to April 1 on QuickStart ($102 online),$50 late fee after April 1; administrative dissolution after two consecutive unfiled years.
+MS,Mississippi,annual,0,250,0,0,50,Jan 1 to April 15 ($0 dom / $250 foreign),Administrative dissolution/revocation after autumn delinquency notice ($50 dom / $100 foreign reinstatement).
+MT,Montana,annual,0,0,0,35,35,Jan 1 to April 15 on biz.sosmt.gov,$35 late filing charge after April 15; involuntary dissolution after December 1.
+ND,North Dakota,annual,50,50,0,50,135,November 15 on FirstStop (standard LLCs),$50 late fee after November 15 ($100 total); involuntary termination 6 months past due.
+WV,West Virginia,annual,25,25,0,50,25,Jan 1 to June 30 on One Stop Portal,$50 late fee after June 30 ($75 total); administrative dissolution after 60-day delinquency notice.
+RI,Rhode Island,annual,50,50,400,25,50,Feb 1 to May 1 SOS report + $400 RI min tax,$25 SOS penalty after May 31; certificate revocation follows 60-day notice if unfiled.
+TN,Tennessee,annual,300,300,0,0,70,April 1 for calendar-year LLCs on TNCaB,Administrative dissolution after 60-day delinquency notice ($70 reinstatement plus Department of Revenue tax clearance).
+VT,Vermont,annual,45,170,0,25,25,March 31 for calendar-year LLCs ($45 dom),$25 late fee and involuntary termination if unfiled past statutory grace window.
+AK,Alaska,biennial,100,200,0,37.5,100,Jan 2 every 2 years (odd/even parity),$37.50 domestic ($75 foreign) late penalty after Feb 1; involuntary dissolution follows 60-day notice.
+IA,Iowa,biennial,30,30,0,0,60,Jan 1 to April 1 odd-numbered years ($30 online),60-day delinquency notice precedes administrative dissolution.
+NE,Nebraska,biennial,25,25,0,0,30,Jan 1 to April 1 odd-numbered years ($25 online),Administrative dissolution if unfiled by June 2 of the odd-numbered report year.
+KS,Kansas,biennial,90,90,0,0,85,"April 15 every 2 years (odd/even parity, $90 online)",Three-month statutory delinquency buffer (until July 15) before articles are forfeited.
+DC,District of Columbia,biennial,300,300,0,100,300,April 1 biennially (Form BRA-25 on CorpOnline),$100 late fee after April 1; administrative revocation in September if unfiled.
+HI,Hawaii,annual,12.5,12.5,0,10,25,End of registration calendar quarter ($12.50 online),$10 late fee per delinquent year; involuntary cancellation after two consecutive unfiled years.
+ID,Idaho,annual,0,0,0,0,30,Last day of anniversary month ($0 online SOSBiz),"$0 monetary late fee, but administrative dissolution triggers 60 days past the due date ($30 reinstatement)."
+LA,Louisiana,annual,35,35,0,0,125,On or before anniversary date ($35 on geauxBIZ),Marked Not in Good Standing immediately past due; charter revocation after 3 consecutive unfiled years ($125 reinstatement).
+OK,Oklahoma,annual,25,25,0,0,50,Exact anniversary date ($25 Annual Certificate),Loses good standing 60 days past due; cancelled after 3 years delinquent.
+SD,South Dakota,annual,55,55,0,50,150,Last day of anniversary month ($55 online),$50 late fee immediately past due; administrative dissolution 60 days after delinquency notice.
+AZ,Arizona,none,0,0,0,0,0,No routine Arizona Corporation Commission annual LLC report,No annual report delinquency; maintain active statutory agent to preserve good standing.
+MO,Missouri,none,0,0,0,0,0,No routine Missouri Secretary of State annual LLC report,No annual report delinquency; update registered agent promptly when changed.
+NM,New Mexico,none,0,0,0,0,0,No routine New Mexico SOS annual LLC report,No annual report delinquency; keep registered agent current.
+OH,Ohio,none,0,0,0,0,0,No routine Ohio Secretary of State annual LLC report,No SOS annual report delinquency; keep statutory agent active.
+SC,South Carolina,none,0,0,0,0,0,No SOS annual report (unless taxed as C-corp),No annual report delinquency for standard pass-through LLCs.
+AL,Alabama,none,0,0,0,0,0,No SOS report; BPT exempt at or under $100 (Act 2022-252),No SOS annual report delinquency; file Form BPT-IN initial return within 2.5 months of formation.
